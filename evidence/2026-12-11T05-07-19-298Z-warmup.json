@@ -1,0 +1,278 @@
+{
+  "account": "A",
+  "address": "0x62dD96f93A398D608417D6EE9690fc292Ca27757",
+  "sponsor": "0x0873E89858D3B08da1B7Bd63a8846a12FfdB1356",
+  "broadcast": true,
+  "activation": {
+    "activated": true,
+    "nonce": "9",
+    "balancePros": "0.019834352"
+  },
+  "validSponsoredTx": {
+    "decision": "UNKNOWN",
+    "decisionReason": "Cannot prove safety: P02 Allowlist, P03 Gas cap, P06 Voucher. Use --allow-unknown to override (logged).",
+    "rules": [
+      {
+        "code": "P01",
+        "name": "Activation",
+        "status": "PASS",
+        "message": "Sender exists on-chain (nonce 9, balance 0.019834352).",
+        "evidence": {
+          "nonce": "9",
+          "balanceWei": "19834352000000000"
+        }
+      },
+      {
+        "code": "P02",
+        "name": "Allowlist",
+        "status": "UNKNOWN",
+        "message": "No allowlist source for payer 0x0873E89858D3B08da1B7Bd63a8846a12FfdB1356: this sponsor publishes no on-chain allowlist read."
+      },
+      {
+        "code": "P03",
+        "name": "Gas cap",
+        "status": "UNKNOWN",
+        "message": "Sponsor gas cap could not be read from the chain."
+      },
+      {
+        "code": "P04",
+        "name": "Value zero",
+        "status": "PASS",
+        "message": "Transaction value is 0."
+      },
+      {
+        "code": "P05",
+        "name": "Payer identity",
+        "status": "PASS",
+        "message": "payerData is empty: no identity claim to spoof."
+      },
+      {
+        "code": "P06",
+        "name": "Voucher",
+        "status": "UNKNOWN",
+        "message": "Voucher rules for payer 0x0873E89858D3B08da1B7Bd63a8846a12FfdB1356 are not published on-chain; payerData is passed through unverified."
+      },
+      {
+        "code": "P07",
+        "name": "Dry run",
+        "status": "PASS",
+        "message": "eth_call with payer/payerData succeeded: the target call is predicted to succeed.",
+        "evidence": {
+          "estimatedGas": "76192"
+        }
+      },
+      {
+        "code": "P08",
+        "name": "Quota",
+        "status": "PASS",
+        "message": "Faucet allowance 0.01 covers the 0.00091431 reservation."
+      },
+      {
+        "code": "P09",
+        "name": "Sponsor funded",
+        "status": "PASS",
+        "message": "Sponsor locked balance 999.968670212 is above the water level and the fee cap covers this transaction.",
+        "evidence": {
+          "lockedWei": "999968670212000000000"
+        }
+      },
+      {
+        "code": "P10",
+        "name": "Sponsor preview",
+        "status": "PASS",
+        "message": "willPay preview returned true for this exact context."
+      }
+    ],
+    "blocked": false,
+    "overrides": [
+      "ALLOW-UNKNOWN override of: P02, P03, P06"
+    ],
+    "gasLimit": "91431",
+    "maxFeePerGas": "10000000000",
+    "upfrontReserveWei": "914310000000000",
+    "precomputedTxHash": "0x9cf628097fa6d1ab154c73dd4e4a07444ab30ad3b86f966203b2cefc7c2aca18",
+    "snapshotBefore": {
+      "address": "0x62dD96f93A398D608417D6EE9690fc292Ca27757",
+      "balanceWei": "19834352000000000",
+      "balancePros": "0.019834352",
+      "latestNonce": "9",
+      "pendingNonce": "9",
+      "blockNumber": "34385034",
+      "challengeQuota": null
+    },
+    "broadcastHash": "0x9cf628097fa6d1ab154c73dd4e4a07444ab30ad3b86f966203b2cefc7c2aca18",
+    "snapshotAfter": {
+      "address": "0x62dD96f93A398D608417D6EE9690fc292Ca27757",
+      "balanceWei": "19834352000000000",
+      "balancePros": "0.019834352",
+      "latestNonce": "10",
+      "pendingNonce": "10",
+      "blockNumber": "34385038",
+      "challengeQuota": null
+    },
+    "outcome": "INCLUDED",
+    "forensics": {
+      "txHash": "0x9cf628097fa6d1ab154c73dd4e4a07444ab30ad3b86f966203b2cefc7c2aca18",
+      "explorerUrl": "https://atlantic.pharosscan.xyz/tx/0x9cf628097fa6d1ab154c73dd4e4a07444ab30ad3b86f966203b2cefc7c2aca18",
+      "blockNumber": "34385036",
+      "transactionIndex": 0,
+      "type": "0x53",
+      "isSponsored": true,
+      "status": "SUCCESS",
+      "statusRaw": 1,
+      "sender": "0x62dD96f93A398D608417D6EE9690fc292Ca27757",
+      "to": "0x8C8bd92385A2945b1C9Dc3e6E33b4b24E09c0983",
+      "payer": "0x0873E89858D3B08da1B7Bd63a8846a12FfdB1356",
+      "gasLimit": "91431",
+      "gasUsed": "59255",
+      "effectiveGasPriceGwei": "1.0",
+      "actualGasFeeWei": "59255000000000",
+      "actualGasFeePros": "0.000059255",
+      "senderDeltaWei": "0",
+      "senderDeltaPros": "0.0",
+      "senderDeltaSource": "pre_post_snapshot",
+      "feeBearer": "PAYER",
+      "classification": "SPONSORED_EXECUTION_SUCCESS",
+      "sponsorApproved": true,
+      "sponsorDecisionSource": "successful_0x53_receipt",
+      "sponsorLogs": [],
+      "quotaBeforeWei": null,
+      "quotaAfterWei": null,
+      "quotaDeltaWei": null
+    }
+  },
+  "rejectedRequest": {
+    "decision": "BLOCK_P04",
+    "decisionReason": "P04 Value zero: Transaction value is 1 wei. ChallengeSponsor only sponsors zero-value calls; a nonzero value is declined and the sender pays. | P07 Dry run: Predicted application revert: execution reverted (no data present; likely require(false) occurred (action=\"call\", data=\"0x\", reason=\"require(false)\", transaction={ \"data\": \"0xa444f5e900000000000000000000000000000000000000000000000. An approved sponsored call that reverts still burns quota and payer gas, so do not send this.",
+    "rules": [
+      {
+        "code": "P01",
+        "name": "Activation",
+        "status": "PASS",
+        "message": "Sender exists on-chain (nonce 10, balance 0.019834352).",
+        "evidence": {
+          "nonce": "10",
+          "balanceWei": "19834352000000000"
+        }
+      },
+      {
+        "code": "P02",
+        "name": "Allowlist",
+        "status": "UNKNOWN",
+        "message": "No allowlist source for payer 0x0873E89858D3B08da1B7Bd63a8846a12FfdB1356: this sponsor publishes no on-chain allowlist read."
+      },
+      {
+        "code": "P03",
+        "name": "Gas cap",
+        "status": "UNKNOWN",
+        "message": "Sponsor gas cap could not be read from the chain."
+      },
+      {
+        "code": "P04",
+        "name": "Value zero",
+        "status": "FAIL",
+        "message": "Transaction value is 1 wei. ChallengeSponsor only sponsors zero-value calls; a nonzero value is declined and the sender pays."
+      },
+      {
+        "code": "P05",
+        "name": "Payer identity",
+        "status": "PASS",
+        "message": "payerData is empty: no identity claim to spoof."
+      },
+      {
+        "code": "P06",
+        "name": "Voucher",
+        "status": "UNKNOWN",
+        "message": "Voucher rules for payer 0x0873E89858D3B08da1B7Bd63a8846a12FfdB1356 are not published on-chain; payerData is passed through unverified."
+      },
+      {
+        "code": "P07",
+        "name": "Dry run",
+        "status": "FAIL",
+        "message": "Predicted application revert: execution reverted (no data present; likely require(false) occurred (action=\"call\", data=\"0x\", reason=\"require(false)\", transaction={ \"data\": \"0xa444f5e900000000000000000000000000000000000000000000000. An approved sponsored call that reverts still burns quota and payer gas, so do not send this.",
+        "evidence": {
+          "revertReason": "execution reverted (no data present; likely require(false) occurred (action=\"call\", data=\"0x\", reason=\"require(false)\", transaction={ \"data\": \"0xa444f5e900000000000000000000000000000000000000000000000"
+        }
+      },
+      {
+        "code": "P08",
+        "name": "Quota",
+        "status": "PASS",
+        "message": "Faucet allowance 0.009908569 covers the 0.0015 reservation."
+      },
+      {
+        "code": "P09",
+        "name": "Sponsor funded",
+        "status": "PASS",
+        "message": "Sponsor locked balance 999.968610957 is above the water level and the fee cap covers this transaction.",
+        "evidence": {
+          "lockedWei": "999968610957000000000"
+        }
+      },
+      {
+        "code": "P10",
+        "name": "Sponsor preview",
+        "status": "PASS",
+        "message": "willPay preview returned true for this exact context."
+      }
+    ],
+    "blocked": false,
+    "overrides": [
+      "FORCE override of FAIL rules: P04, P07",
+      "ALLOW-UNKNOWN override of: P02, P03, P06"
+    ],
+    "gasLimit": "150000",
+    "maxFeePerGas": "10000000000",
+    "upfrontReserveWei": "1500000000000000",
+    "precomputedTxHash": "0xa9c3893318aec29affa3d3f52a140b58f4acd238b5c377ad61cfaf4956db6c35",
+    "snapshotBefore": {
+      "address": "0x62dD96f93A398D608417D6EE9690fc292Ca27757",
+      "balanceWei": "19834352000000000",
+      "balancePros": "0.019834352",
+      "latestNonce": "10",
+      "pendingNonce": "10",
+      "blockNumber": "34385044",
+      "challengeQuota": null
+    },
+    "broadcastHash": "0xa9c3893318aec29affa3d3f52a140b58f4acd238b5c377ad61cfaf4956db6c35",
+    "snapshotAfter": {
+      "address": "0x62dD96f93A398D608417D6EE9690fc292Ca27757",
+      "balanceWei": "19834352000000000",
+      "balancePros": "0.019834352",
+      "latestNonce": "11",
+      "pendingNonce": "11",
+      "blockNumber": "34385049",
+      "challengeQuota": null
+    },
+    "outcome": "INCLUDED",
+    "forensics": {
+      "txHash": "0xa9c3893318aec29affa3d3f52a140b58f4acd238b5c377ad61cfaf4956db6c35",
+      "explorerUrl": "https://atlantic.pharosscan.xyz/tx/0xa9c3893318aec29affa3d3f52a140b58f4acd238b5c377ad61cfaf4956db6c35",
+      "blockNumber": "34385046",
+      "transactionIndex": 0,
+      "type": "0x53",
+      "isSponsored": true,
+      "status": "REVERTED",
+      "statusRaw": 0,
+      "sender": "0x62dD96f93A398D608417D6EE9690fc292Ca27757",
+      "to": "0x8C8bd92385A2945b1C9Dc3e6E33b4b24E09c0983",
+      "payer": "0x0873E89858D3B08da1B7Bd63a8846a12FfdB1356",
+      "gasLimit": "150000",
+      "gasUsed": "42256",
+      "effectiveGasPriceGwei": "1.0",
+      "actualGasFeeWei": "42256000000000",
+      "actualGasFeePros": "0.000042256",
+      "senderDeltaWei": "0",
+      "senderDeltaPros": "0.0",
+      "senderDeltaSource": "pre_post_snapshot",
+      "feeBearer": "PAYER",
+      "classification": "SPONSORED_FEE_ATTRIBUTION_UNRESOLVED",
+      "sponsorApproved": null,
+      "sponsorDecisionSource": null,
+      "sponsorLogs": [],
+      "quotaBeforeWei": null,
+      "quotaAfterWei": null,
+      "quotaDeltaWei": null
+    }
+  }
+}

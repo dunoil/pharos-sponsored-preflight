@@ -1,0 +1,31 @@
+{
+  "bin": {
+    "preflight": "./dist/src/cli.js"
+  },
+  "dependencies": {
+    "ethers": "6.17.0"
+  },
+  "description": "Preflight Guard and fee-attribution CLI/SDK for native sponsored type 0x53 transactions on Pharos Atlantic Testnet",
+  "devDependencies": {
+    "typescript": "^5.9.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT",
+  "name": "pharos-sponsored-preflight",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "node scripts/secret-scan.mjs",
+    "preflight": "node dist/src/cli.js",
+    "secret-scan": "node scripts/secret-scan.mjs",
+    "start": "node dist/src/cli.js",
+    "test": "npm run build && node --test dist/test/unit/*.test.js",
+    "test:unit": "npm run build && node --test dist/test/unit/*.test.js",
+    "verify:5a": "node dist/src/cli.js verify --suite 5a --broadcast",
+    "verify:5b": "node dist/src/cli.js verify --suite 5b --broadcast",
+    "verify:5c": "node dist/src/cli.js concurrency --broadcast"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}

@@ -1,0 +1,105 @@
+{
+  "adaptation": "No dedicated 1-slot micro-pool sponsor was provided (PHAROS_RACE_POOL_SPONSOR empty), so this is a parallel-execution probe, not a last-1-slot race.",
+  "gasLimit": "53477",
+  "maxFeePerGasGwei": "10.0",
+  "upfrontReservePerRacerWei": "534770000000000",
+  "racerA": {
+    "address": "0x62dD96f93A398D608417D6EE9690fc292Ca27757",
+    "precomputedHash": "0xcdac1a591653f2b85770ce2df4f0194495e771a239c391b9bd551b2db04742ff",
+    "submit": "fulfilled",
+    "submitError": null
+  },
+  "racerB": {
+    "address": "0xC05D29fCBFf82D090b972BaAcFB7937aD6251141",
+    "precomputedHash": "0x17431ecb0fd336cb546cffb888a9ac61179b1000aecb4e86e8eb82dda85e3550",
+    "submit": "fulfilled",
+    "submitError": null
+  },
+  "forensicsA": {
+    "txHash": "0xcdac1a591653f2b85770ce2df4f0194495e771a239c391b9bd551b2db04742ff",
+    "explorerUrl": "https://atlantic.pharosscan.xyz/tx/0xcdac1a591653f2b85770ce2df4f0194495e771a239c391b9bd551b2db04742ff",
+    "blockNumber": "34385230",
+    "transactionIndex": 1,
+    "type": "0x53",
+    "isSponsored": true,
+    "status": "SUCCESS",
+    "statusRaw": 1,
+    "sender": "0x62dD96f93A398D608417D6EE9690fc292Ca27757",
+    "to": "0x8C8bd92385A2945b1C9Dc3e6E33b4b24E09c0983",
+    "payer": "0xfa219F1493D5ee63cEbC266327E40F0A299D431B",
+    "gasLimit": "53477",
+    "gasUsed": "34266",
+    "effectiveGasPriceGwei": "1.0",
+    "actualGasFeeWei": "34266000000000",
+    "actualGasFeePros": "0.000034266",
+    "senderDeltaWei": "0",
+    "senderDeltaPros": "0.0",
+    "senderDeltaSource": "adjacent_block_state",
+    "feeBearer": "PAYER",
+    "classification": "SPONSORED_EXECUTION_SUCCESS",
+    "sponsorApproved": true,
+    "sponsorDecisionSource": "successful_0x53_receipt",
+    "sponsorLogs": [
+      {
+        "kind": "CHALLENGE_QUOTA_RESERVED",
+        "sender": "0x62dD96f93A398D608417D6EE9690fc292Ca27757",
+        "nonce": "15",
+        "reservedWei": "534770000000000",
+        "remainingWei": "14965230000000000"
+      }
+    ],
+    "quotaBeforeWei": null,
+    "quotaAfterWei": null,
+    "quotaDeltaWei": null
+  },
+  "forensicsB": {
+    "txHash": "0x17431ecb0fd336cb546cffb888a9ac61179b1000aecb4e86e8eb82dda85e3550",
+    "explorerUrl": "https://atlantic.pharosscan.xyz/tx/0x17431ecb0fd336cb546cffb888a9ac61179b1000aecb4e86e8eb82dda85e3550",
+    "blockNumber": "34385230",
+    "transactionIndex": 0,
+    "type": "0x53",
+    "isSponsored": true,
+    "status": "SUCCESS",
+    "statusRaw": 1,
+    "sender": "0xC05D29fCBFf82D090b972BaAcFB7937aD6251141",
+    "to": "0x8C8bd92385A2945b1C9Dc3e6E33b4b24E09c0983",
+    "payer": "0xfa219F1493D5ee63cEbC266327E40F0A299D431B",
+    "gasLimit": "53477",
+    "gasUsed": "34266",
+    "effectiveGasPriceGwei": "1.0",
+    "actualGasFeeWei": "34266000000000",
+    "actualGasFeePros": "0.000034266",
+    "senderDeltaWei": "0",
+    "senderDeltaPros": "0.0",
+    "senderDeltaSource": "adjacent_block_state",
+    "feeBearer": "PAYER",
+    "classification": "SPONSORED_EXECUTION_SUCCESS",
+    "sponsorApproved": true,
+    "sponsorDecisionSource": "successful_0x53_receipt",
+    "sponsorLogs": [
+      {
+        "kind": "CHALLENGE_QUOTA_RESERVED",
+        "sender": "0xC05D29fCBFf82D090b972BaAcFB7937aD6251141",
+        "nonce": "3",
+        "reservedWei": "534770000000000",
+        "remainingWei": "8395690000000000"
+      }
+    ],
+    "quotaBeforeWei": null,
+    "quotaAfterWei": null,
+    "quotaDeltaWei": null
+  },
+  "includedOrder": [
+    {
+      "blockNumber": "34385230",
+      "transactionIndex": 0
+    },
+    {
+      "blockNumber": "34385230",
+      "transactionIndex": 1
+    }
+  ],
+  "approvedCount": 2,
+  "sameBlock": true,
+  "verdict": "Both approved in parallel: per-sender quota slots did not serialise the pair."
+}
