@@ -3,8 +3,7 @@
 Track 2, Preflight Guard, Diagnostics, or Pool Monitor.
 Build Gasless on Pharos, Atlantic testnet, chain 688689.
 Builder: Duan, solo, GitHub @dunoil.
-Status: draft, 11 Dec 2026. Not submitted. The public repo URL and commit
-hash go here after Duan approves creating the public repo.
+Status: ready for submission, 11 Dec 2026. Public repo: https://github.com/dunoil/pharos-sponsored-preflight, commit 53d7b2967178b453a3111f2c896706e72e4b657d, branch main.
 
 ## Deliverable
 
